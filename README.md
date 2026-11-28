@@ -12,6 +12,7 @@ Estúdio digital para organizar o acervo de prompts e conhecimentos dos cursos d
 | Dependências externas e custos estimados | ✅ [`docs/03-dependencias-e-custos.md`](docs/03-dependencias-e-custos.md) |
 | Esquema do banco (PostgreSQL + pgvector + RLS), testado em Postgres 16 | ✅ [`supabase/migrations/0001_init.sql`](supabase/migrations/0001_init.sql) |
 | Importador da planilha-índice (categorias, duplicatas, parâmetros técnicos) | ✅ [`scripts/import_acervo.py`](scripts/import_acervo.py) |
+| Passo a passo de contas e chaves | ✅ [`docs/04-passo-a-passo-contas.md`](docs/04-passo-a-passo-contas.md) |
 | Aplicação web (Next.js) | ⏳ próxima etapa |
 
 ## Como rodar o importador
